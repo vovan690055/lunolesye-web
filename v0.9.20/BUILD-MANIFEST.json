@@ -9,7 +9,7 @@
   "original_wasm_sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0",
   "original_wasm_bytes": 32012415,
   "exact_exported_pck_sha256": "4028ec7aa82a13ad430c53bc31b20fbd9d1f4924a312fae51ee52c3f22a09a1a",
-  "transport": "Existing exact public split WASM/loader and private .19 above-fold launcher retained; only PCK size config, version and first-loop/schema transfer instructions changed. Actual .20 CTA viewport NOT RUN.",
+  "transport": "Exact official split WASM/loader and .20 game pack unchanged. Above-fold launcher readiness correction: disabled accessible preparation state until script dependencies and Engine constructor complete and click handler bound; explicit reload on failure. Deterministic launcher model 47/0; actual hosted candidate validation pending.",
   "reused_blobs": {
     "index.js": {
       "sha": "3386c944d7b0554fb4cafd47c1bebd6942dbc7f8",
@@ -79,9 +79,9 @@
   },
   "new_blobs": {
     "index.html": {
-      "git_blob_sha": "95fdb935e8492e3bdce07157b9eb9f2c0f2472a7",
-      "sha256": "538ed8a099c2828639554f02bb712a78753acc5a0127b13ec88b043d7c8d2f47",
-      "bytes": 9663
+      "git_blob_sha": "9aad227eb159ec34f0dba936ae3146404fd95b11",
+      "sha256": "5fc098ae511bb1e20d22c48e5433e8767ee6e08a685368ecb85b27e6a0ef355e",
+      "bytes": 10273
     },
     "index.pck": {
       "git_blob_sha": "d44d8040ec6f9d02c24312e61e37fc4f33dd5c0a",
