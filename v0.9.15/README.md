@@ -1,0 +1,1 @@
+Лунолесье D6+D7+D8 0.9.15 — versioned preview, not 1.0. Exported game/engine files only. Separate save profile; stable root and v0.9.11 retained. Local desktop Chrome hardware WebGL2 startup and HUD pass. Mobile UI small; some marker overlap remains; physical phones and their persistence untested.

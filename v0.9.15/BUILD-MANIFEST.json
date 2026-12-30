@@ -1,0 +1,99 @@
+{
+  "candidate": "D6+D7+D8 v0.9.15 versioned public preview",
+  "repo": "vovan690055/lunolesye-web",
+  "base_commit": "ba51d2151e173aed29dd0bbd88e98ed8dc2107a9",
+  "base_tree": "f15ebe053bed241c79e3e558ed01f665ba5541fb",
+  "preview_path": "v0.9.15/",
+  "preview_url": "https://vovan690055.github.io/lunolesye-web/v0.9.15/",
+  "profile": "/userfs/Lunolesye-D6-D7-D8-v0.9.15",
+  "original_wasm_sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0",
+  "original_wasm_bytes": 32012415,
+  "exact_exported_pck_sha256": "32585d749c9be5a21ed4bdb798f51a74f3ace2fa4080317f0a900bef753b9171",
+  "transport": "Prior root WASM split verified identical bytes and SHA. Adapter is reused, existing launcher HTML modified only version, PCK size and preview storage/QA caveat. No hidden game commands.",
+  "reused_blobs": {
+    "index.js": {
+      "sha": "3386c944d7b0554fb4cafd47c1bebd6942dbc7f8",
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16",
+      "bytes": 282807
+    },
+    "index.apple-touch-icon.png": {
+      "sha": "661a56c3fed917baf3f0e8cf4dce98158dce79ed",
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0",
+      "bytes": 24979
+    },
+    "index.audio.position.worklet.js": {
+      "sha": "e0c6576e38b78c32ef35fe46fde7203b8b8ff8d7",
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9",
+      "bytes": 2968
+    },
+    "index.audio.worklet.js": {
+      "sha": "3b94cab85cb937fa27056d17648cdbb73e44bdbd",
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "bytes": 7298
+    },
+    "index.icon.png": {
+      "sha": "7506afa9cefe871cceb4277f080a9480c482055f",
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7",
+      "bytes": 7368
+    },
+    "index.png": {
+      "sha": "766b0b66efb1ac8cb53d9cd6b7fa2ef70c6ec559",
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "bytes": 21443
+    },
+    "index.wasm.part-01.bin": {
+      "sha": "d69c7ad4bd65a843f6fab5fc92e78d6bca0dcd3c",
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04",
+      "bytes": 16006208
+    },
+    "index.wasm.part-02.bin": {
+      "sha": "77f6ccf4c224a211c8a85b7eb09e7ec002dc7022",
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7",
+      "bytes": 16006207
+    },
+    "wasm-parts.js": {
+      "sha": "8005eec47679b9f0d8631d46cc76775a45f461d9",
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922",
+      "bytes": 3974
+    },
+    "FONT-NOTICE.txt": {
+      "sha": "e9dbd010263dc0310e027d02e898786966995c5b",
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "bytes": 5208
+    },
+    "GODOT-COPYRIGHT.txt": {
+      "sha": "01eae4b19e8f0e57ae39b10d664f3e8b30be3d34",
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a",
+      "bytes": 100339
+    },
+    "GODOT-LICENSE.txt": {
+      "sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149
+    },
+    "ORIGINAL-ASSETS.txt": {
+      "sha": "9bcad428dd8060a7c8e83da6844682510dd03730",
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e",
+      "bytes": 1408
+    }
+  },
+  "new_blobs": {
+    "index.html": {
+      "git_blob_sha": "d68dc3e5d449c6f2b5f364074b66f8f3a51b4cb8",
+      "sha256": "a2b7de75cb2496136738907015b9c4d895b2cc1528033e77c7c7a5fa2b4d5462",
+      "bytes": 9186
+    },
+    "index.pck": {
+      "git_blob_sha": "2e8e93a46717d8977b5e1ad08c41e64efea5bd33",
+      "sha256": "32585d749c9be5a21ed4bdb798f51a74f3ace2fa4080317f0a900bef753b9171",
+      "bytes": 10813952
+    },
+    "README.md": {
+      "git_blob_sha": "d6991464ad92c5908131203f552dda0280c8e5bc",
+      "sha256": "a7d037bd3b5c8f2f276bb95ed31ebb6390d79a17d10c87f49d1a52e21f6bc1d4",
+      "bytes": 310
+    }
+  },
+  "runtime_status": "Local desktop Chrome 159 RTX WebGL2 PASS (startup 28.473s, all 8 requests HTTP200, welcome to world, vector star/chevron visible). Actual Web packed oracle 2846/2846 PASS. Hosted runtime pending; physical phones/persistence NOT RUN. Mobile UI tiny and residual marker overlap known.",
+  "source_sha256": "4c9eedd5793b8e66c20b5b2ffc70fb3324f1754ca3fd00f5260c9b5554014bdd"
+}
