@@ -1,0 +1,100 @@
+{
+  "candidate": "Lunolesye v0.9.21 combined D16/D14/D21/D22/D23B/D24 preview",
+  "repo": "vovan690055/lunolesye-web",
+  "base_commit": "13c4f971a3838c4cda80fbb1bc023b6d3f3ab02d",
+  "base_tree": "157b3f2255bd14a399d563c58d6d3bab9db1bd2a",
+  "preview_path": "v0.9.21/",
+  "preview_url": "https://vovan690055.github.io/lunolesye-web/v0.9.21/",
+  "profile": "/userfs/Lunolesye-v0.9.21",
+  "source_sha256": "730d8da3bdb8260000c2690e618102382de4561cb97fe2711e2e80dd450c2788",
+  "original_wasm_sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0",
+  "original_wasm_bytes": 32012415,
+  "exact_exported_pck_sha256": "a5ee1311e328e8aaf307be09a6e9a03edc950d5b56c0be334d6b36c7ad83d6af",
+  "transport": "Corrected .20 above-fold disabled accessible preparation/ready state retained exactly; only .21 version, PCK size and manual selected-file instructions changed. Two unchanged exact WASM parts and verifier.",
+  "reused_blobs": {
+    "index.js": {
+      "sha": "3386c944d7b0554fb4cafd47c1bebd6942dbc7f8",
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16",
+      "bytes": 282807
+    },
+    "index.apple-touch-icon.png": {
+      "sha": "661a56c3fed917baf3f0e8cf4dce98158dce79ed",
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0",
+      "bytes": 24979
+    },
+    "index.audio.position.worklet.js": {
+      "sha": "e0c6576e38b78c32ef35fe46fde7203b8b8ff8d7",
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9",
+      "bytes": 2968
+    },
+    "index.audio.worklet.js": {
+      "sha": "3b94cab85cb937fa27056d17648cdbb73e44bdbd",
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "bytes": 7298
+    },
+    "index.icon.png": {
+      "sha": "7506afa9cefe871cceb4277f080a9480c482055f",
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7",
+      "bytes": 7368
+    },
+    "index.png": {
+      "sha": "766b0b66efb1ac8cb53d9cd6b7fa2ef70c6ec559",
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "bytes": 21443
+    },
+    "index.wasm.part-01.bin": {
+      "sha": "d69c7ad4bd65a843f6fab5fc92e78d6bca0dcd3c",
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04",
+      "bytes": 16006208
+    },
+    "index.wasm.part-02.bin": {
+      "sha": "77f6ccf4c224a211c8a85b7eb09e7ec002dc7022",
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7",
+      "bytes": 16006207
+    },
+    "wasm-parts.js": {
+      "sha": "8005eec47679b9f0d8631d46cc76775a45f461d9",
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922",
+      "bytes": 3974
+    },
+    "FONT-NOTICE.txt": {
+      "sha": "e9dbd010263dc0310e027d02e898786966995c5b",
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "bytes": 5208
+    },
+    "GODOT-COPYRIGHT.txt": {
+      "sha": "01eae4b19e8f0e57ae39b10d664f3e8b30be3d34",
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a",
+      "bytes": 100339
+    },
+    "GODOT-LICENSE.txt": {
+      "sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149
+    },
+    "ORIGINAL-ASSETS.txt": {
+      "sha": "9bcad428dd8060a7c8e83da6844682510dd03730",
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e",
+      "bytes": 1408
+    }
+  },
+  "new_blobs": {
+    "index.html": {
+      "sha256": "93738011dcd9a216a3d49fe4b53e7dc61a446a24a4832addb615f151296d4ded",
+      "git_blob_sha": "3f3413547ca13a1e7c4809e1ee8578f87dd717c1",
+      "bytes": 10282
+    },
+    "index.pck": {
+      "sha256": "a5ee1311e328e8aaf307be09a6e9a03edc950d5b56c0be334d6b36c7ad83d6af",
+      "git_blob_sha": "a8683571aab4f879a46a9843357d23e5f6dc09dc",
+      "bytes": 10884100
+    },
+    "README.md": {
+      "sha256": "8bc160fb84683e33ded73253fa20a92f9707cc077e2f339f5cbfcd5f30ce730d",
+      "git_blob_sha": "7b54b56738452ac185b31a30b0d06d00235d915c",
+      "bytes": 1277
+    }
+  },
+  "runtime_status": "Combined source 33411/0 (114 suites); canonical packed 3624/0 + profile; exact official Windows/Web byte-identical common PCK 18130/0 + profile. Actual RTX native original raw full 2244 checks / 1 failure, solely inherited QA-only stale .19 About assertion; actual .21 About independently validated via raw12/0, both actual timing gates passed; exact focused real 1757/0, root combined screenshot acceptance, exact official Windows standalone startup clean. Actual exact official Web RTX Chrome local 844×390 and 667×375 touch emulation: fresh welcome and explicit .20 schema5 selected-file import preview/confirm as scoped; 844 cancel preserved, actual food delivery + feedback, export and previous backup exact, browser restart retained title4; 667 import title3/cursors and export/manual restart. Minor residual P2: selected-detail quantity may initially require one swipe below footer; brief touch hover overlay clears. Physical phones NOT RUN. Hosted exact .21 pending independent smoke. Preview, not final 1.0.",
+  "save_portability": "Separate .21 schema5 profile; .20/.19 schema5 or .18 schema4 explicit selected file through Меню → Перенос города. No automatic migration or overwrite old profiles."
+}
