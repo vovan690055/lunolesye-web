@@ -1,0 +1,1 @@
+Лунолесье D10A 0.9.16 — versioned preview, not 1.0; responsive landscape HUD. Exported game/engine files only. Separate save profile, prior versions preserved. Actual Chrome touch emulation 844×390 and 667×375 passed, 44–45 CSS px targets, legal build and crop, stock/rotation preserved. Physical phones and storage not tested; residual world marker overlap/glyph known.
