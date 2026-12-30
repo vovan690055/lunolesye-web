@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Лунолесье — ранняя браузерная версия</title>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+<style>
+:root { color-scheme:dark; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background:#15251d; color:#f4ead1; }
+* { box-sizing:border-box; }
+html,body { margin:0; width:100%; height:100%; overflow:hidden; }
+#canvas { display:block; width:100vw; height:100dvh; border:0; touch-action:none; outline:none; }
+#launcher { position:fixed; inset:0; overflow:auto; background:radial-gradient(ellipse at 75% 15%,#40563c 0%,#1e3228 55%,#111f18 100%); z-index:2; padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left)); display:flex; align-items:center; }
+#launcher[hidden], [hidden] { display:none !important; }
+.panel { width:min(940px,100%); margin:auto; padding:clamp(20px,4vw,36px); border:1px solid #9a9361; border-radius:22px; background:#283b2e; box-shadow:0 12px 45px #0a160d80; }
+.tag { display:inline-block; padding:6px 12px; border:1px solid #b9a875; border-radius:999px; font-size:.8rem; color:#e7d19a; letter-spacing:.03em; }
+h1 { margin:.45rem 0 .3rem; font-size:clamp(2rem,4vw,3.8rem); line-height:1.04; color:#f5dc97; }
+.lead { font-size:clamp(1rem,2vw,1.14rem); color:#e2ebcc; margin:.6rem 0 1.1rem; }
+.columns { display:grid; grid-template-columns:1.1fr 1fr; gap:20px; }
+.card { padding:16px; border-radius:14px; border:1px solid #617857; background:#1b2e23; }
+h2 { font-size:1.12rem; margin:0 0 .65rem; color:#f6dfa4; }
+ol,ul { padding-left:1.25rem; margin:.25rem 0; line-height:1.55; }
+strong { color:#f7d995; }
+small { color:#c5d3b6; line-height:1.4; display:block; }
+#startRow { margin-top:18px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+button { font:inherit; font-weight:750; color:#273924; background:#efd18b; border:2px solid #f8e6ab; min-height:48px; padding:13px 28px; border-radius:12px; cursor:pointer; }
+button:hover { background:#ffe2a0; }
+button:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+button:disabled { filter:grayscale(.4); opacity:.65; cursor:wait; }
+#progress { width:100%; display:block; height:12px; accent-color:#dfc378; }
+#notice { color:#f0d7b3; line-height:1.4; margin:.8rem 0 0; white-space:pre-wrap; overflow-wrap:anywhere; }
+#portrait { margin-top:10px; padding:12px; border:1px solid #e1ba78; border-radius:10px; color:#ffe4a3; }
+@media (max-width:680px) { .columns { grid-template-columns:1fr; gap:12px; } .panel { padding:18px; } }
+@media (orientation:landscape) and (max-height:520px) { #launcher { align-items:flex-start; } .panel { padding:15px; } h1 { font-size:1.8rem; } .lead { margin:.2rem 0 .6rem; } .card { padding:10px; font-size:.88rem; } #startRow { margin-top:10px; } }
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="Игровое поле Лунолесья">Для игры нужен браузер с WebGL 2.</canvas>
+<noscript>Для запуска игры включите JavaScript.</noscript>
+<main id="launcher" aria-label="Как начать игру">
+ <section class="panel">
+  <span class="tag">РАННЯЯ ВЕБ-ВЕРСИЯ · 0.9</span>
+  <h1>Лунолесье</h1>
+  <p class="lead">Создайте фэнтезийное поселение, выращивайте урожай, работайте на заказ и открывайте новые земли.</p>
+  <div class="columns" id="instructions">
+   <section class="card"><h2>Первые шаги</h2><ol>
+    <li>«Строить» → <strong>Поле</strong> → свободная клетка → «Подтвердить».</li>
+    <li>Выберите поле, посейте пшеницу и соберите урожай, когда он готов.</li>
+    <li>Постройте <strong>Мельницу</strong>: пшеница → мука.</li>
+    <li>Постройте <strong>Пекарню</strong>: мука → хлеб.</li>
+    <li>Нажмите ратушу и выполните заказ. Получайте монеты, улучшайте ратушу и открывайте уровни.</li>
+   </ol></section>
+   <section class="card"><h2>Управление</h2><ul>
+    <li><strong>ПК:</strong> клик — выбрать, перетаскивание — двигать карту, колёсико — масштаб. WASD — камера, Esc — отменить.</li>
+    <li><strong>Телефон:</strong> касание — выбрать, один палец — сдвиг карты, два — масштаб. Лучше альбомный режим.</li>
+    <li>Дерево и камень можно добывать с обозначенных участков или через склад.</li>
+    <li>«Журнал» подскажет, что делать дальше. «Сохранить» записывает город в этот браузер.</li>
+   </ul></section>
+  </div>
+  <p id="portrait" hidden>Для удобного управления поверните телефон горизонтально.</p>
+  <div id="startRow"><button id="start" type="button">Начать игру</button><small id="saveInfo">Без регистрации. Сохранения остаются в этом браузере и на этом сайте; очистка данных сайта может удалить город.</small></div>
+  <progress id="progress" hidden aria-label="Загрузка игры"></progress>
+  <p id="notice" role="status" aria-live="polite"></p>
+ </section>
+</main>
+<script src="index.js"></script>
+<script src="wasm-parts.js"></script>
+<script>
+'use strict';
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":8980864,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+const engine = new Engine(GODOT_CONFIG);
+const launcher=document.getElementById('launcher'), start=document.getElementById('start'), progress=document.getElementById('progress'), notice=document.getElementById('notice'), portrait=document.getElementById('portrait'), canvas=document.getElementById('canvas');
+let started=false;
+const orientation = () => { portrait.hidden = !(innerWidth < 680 && innerHeight > innerWidth); };
+window.addEventListener('resize', orientation); orientation();
+function failure(error) {
+ console.error(error);
+ notice.textContent='Не удалось запустить игру. Проверьте поддержку WebGL 2 и попробуйте обновить браузер.\n'+String(error?.message ?? error ?? 'Неизвестная ошибка');
+ progress.hidden=true; start.disabled=false; start.textContent='Перезагрузить';
+ start.onclick=()=>location.reload(); launcher.hidden=false;
+}
+start.onclick=async()=>{
+ if(started)return;
+ started=true; start.disabled=true; start.textContent='Загрузка…'; progress.hidden=false;
+ notice.textContent='Загружается трёхмерная игра — это может занять некоторое время.';
+ try {
+  const missing=Engine.getMissingFeatures({threads:GODOT_THREADS_ENABLED});
+  if(missing.length)throw Error(missing.join('\n'));
+  // Load and verify the split WASM via official Engine.load; the adapter
+  // restores fetch before normal PCK/audio/game initialization.
+  await LunolesyeWasm.load(Engine, GODOT_CONFIG.executable, document.baseURI, (loaded,total)=>{
+    progress.max=total;progress.value=loaded;
+    notice.textContent=`Подготовка движка: ${Math.round(loaded*100/total)}%`;
+  });
+  notice.textContent='Движок проверен. Запуск игры…';
+  await engine.startGame({
+    canvas:canvas,
+    onProgress:(current,total)=>{
+     if(current>0 && total>0){progress.max=total;progress.value=current;notice.textContent=`Загрузка игры: ${Math.min(100,Math.round(current*100/total))}%`;}
+     else {progress.removeAttribute('value');progress.removeAttribute('max');}
+    },
+    onExit:()=>{launcher.hidden=false;progress.hidden=true;notice.textContent='Игра закрыта. Вы можете запустить её снова.';start.disabled=false;start.textContent='Вернуться в игру';start.onclick=()=>location.reload();}
+  });
+  launcher.hidden=true;canvas.focus();
+ } catch(err){failure(err);}
+};
+</script>
+</body>
+</html>
+

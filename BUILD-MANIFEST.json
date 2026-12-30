@@ -1,0 +1,115 @@
+{
+  "game": "Лунолесье — ранняя веб-версия",
+  "version": "0.9 web preview",
+  "engine": "Godot 4.8 stable Compatibility WebGL 2 single-thread release",
+  "files": [
+    {
+      "name": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "FONT-NOTICE.txt",
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    {
+      "name": "GODOT-COPYRIGHT.txt",
+      "bytes": 100339,
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a"
+    },
+    {
+      "name": "GODOT-LICENSE.txt",
+      "bytes": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    {
+      "name": "ORIGINAL-ASSETS.txt",
+      "bytes": 1408,
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e"
+    },
+    {
+      "name": "index.apple-touch-icon.png",
+      "bytes": 24979,
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0"
+    },
+    {
+      "name": "index.audio.position.worklet.js",
+      "bytes": 2968,
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9"
+    },
+    {
+      "name": "index.audio.worklet.js",
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "name": "index.html",
+      "bytes": 8879,
+      "sha256": "4591bce9ecfbf9162169ad6d2225ca61abe56d81afc3382a92f52a77f078414e"
+    },
+    {
+      "name": "index.icon.png",
+      "bytes": 7368,
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7"
+    },
+    {
+      "name": "index.js",
+      "bytes": 282807,
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16"
+    },
+    {
+      "name": "index.pck",
+      "bytes": 8980864,
+      "sha256": "b57b45159137cc880e970e0837a5af7a836664162613f16c271e63e8c72bd10c"
+    },
+    {
+      "name": "index.png",
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "name": "index.wasm.part-01.bin",
+      "bytes": 16006208,
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04"
+    },
+    {
+      "name": "index.wasm.part-02.bin",
+      "bytes": 16006207,
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7"
+    },
+    {
+      "name": "wasm-parts.js",
+      "bytes": 3974,
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922"
+    }
+  ],
+  "runtime_only": true,
+  "browser_play": "not yet verified in cloud; local static HTTP and native PCK tests only",
+  "save": "local browser origin; data can be removed by browser storage clearing",
+  "notes": "Client-side game assets and compiled scripts are inherently downloadable. No private source repository, save files, user identities, debug QA or server data included.",
+  "distribution": "GitHub web upload compatibility: official original WASM split into two binary parts, verified and reassembled before official Engine.startGame",
+  "original_wasm": {
+    "bytes": 32012415,
+    "sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0",
+    "parts": [
+      {
+        "name": "index.wasm.part-01.bin",
+        "bytes": 16006208,
+        "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04"
+      },
+      {
+        "name": "index.wasm.part-02.bin",
+        "bytes": 16006207,
+        "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7"
+      }
+    ]
+  },
+  "transport_verification": {
+    "official_loader": "actual Engine.load + real Preloader/Response exercised on local HTTP repository subpath using Node VM",
+    "reconstructed_wasm": "exact SHA-256, WebAssembly.validate and compileStreaming passed",
+    "failure_cases": "corrupt and missing parts rejected; original fetch restored; other GET/HEAD/query passed unchanged",
+    "browser_runtime": "not yet verified; does not claim WebGL/IndexedDB/mobile gameplay",
+    "original_package_sha256": "3fbfb8cae08e4cbfd7565401ae688d8fc1838da2b6a7727fe41d4fdb3abfc71e"
+  }
+}
