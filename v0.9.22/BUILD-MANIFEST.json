@@ -1,0 +1,193 @@
+{
+  "candidate": "Lunolesye v0.9.22 playable preview",
+  "repo": "vovan690055/lunolesye-web",
+  "base_commit": "98a8a4e6c82fde62ba54e2f97855ff83483cd5f3",
+  "base_tree": "5255d38954ad36f735a88b3ff117a56fb0154d9e",
+  "preview_path": "v0.9.22/",
+  "preview_url": "https://vovan690055.github.io/lunolesye-web/v0.9.22/",
+  "profile": "/userfs/Lunolesye-v0.9.22",
+  "source_sha256": "76e7c1843ba05dcb66ddf59bb85e614da7991cd8f8c7fc2114d39b3215870c63",
+  "canonical_pck_sha256": "3cb76e589d09eddbf1ba92c8882b2a867c0cae19dffcf9c8d2819d91b26dce82",
+  "official_web_zip_sha256": "1f5875995afc1518b617bf3634c3e63da2cd5acf311656145cca63c805031ca2",
+  "original_wasm_sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0",
+  "original_wasm_bytes": 32012415,
+  "exact_exported_pck_sha256": "686beb134770e6c494fcbee3b3dea3087d64f2eee8b09665a0c807a361fee9a3",
+  "exported_pck_bytes": 10912484,
+  "transport": "Exact prior .21 readiness/handler and WASM loader retained; only version, PCK size, migration/help copy changed.",
+  "reused_blobs": {
+    "index.js": {
+      "git_blob_sha": "3386c944d7b0554fb4cafd47c1bebd6942dbc7f8",
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16",
+      "bytes": 282807
+    },
+    "index.apple-touch-icon.png": {
+      "git_blob_sha": "661a56c3fed917baf3f0e8cf4dce98158dce79ed",
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0",
+      "bytes": 24979
+    },
+    "index.audio.position.worklet.js": {
+      "git_blob_sha": "e0c6576e38b78c32ef35fe46fde7203b8b8ff8d7",
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9",
+      "bytes": 2968
+    },
+    "index.audio.worklet.js": {
+      "git_blob_sha": "3b94cab85cb937fa27056d17648cdbb73e44bdbd",
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "bytes": 7298
+    },
+    "index.icon.png": {
+      "git_blob_sha": "7506afa9cefe871cceb4277f080a9480c482055f",
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7",
+      "bytes": 7368
+    },
+    "index.png": {
+      "git_blob_sha": "766b0b66efb1ac8cb53d9cd6b7fa2ef70c6ec559",
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "bytes": 21443
+    },
+    "index.wasm.part-01.bin": {
+      "git_blob_sha": "d69c7ad4bd65a843f6fab5fc92e78d6bca0dcd3c",
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04",
+      "bytes": 16006208
+    },
+    "index.wasm.part-02.bin": {
+      "git_blob_sha": "77f6ccf4c224a211c8a85b7eb09e7ec002dc7022",
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7",
+      "bytes": 16006207
+    },
+    "wasm-parts.js": {
+      "git_blob_sha": "8005eec47679b9f0d8631d46cc76775a45f461d9",
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922",
+      "bytes": 3974
+    },
+    "FONT-NOTICE.txt": {
+      "git_blob_sha": "e9dbd010263dc0310e027d02e898786966995c5b",
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "bytes": 5208
+    },
+    "GODOT-COPYRIGHT.txt": {
+      "git_blob_sha": "01eae4b19e8f0e57ae39b10d664f3e8b30be3d34",
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a",
+      "bytes": 100339
+    },
+    "GODOT-LICENSE.txt": {
+      "git_blob_sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe",
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149
+    },
+    "ORIGINAL-ASSETS.txt": {
+      "git_blob_sha": "9bcad428dd8060a7c8e83da6844682510dd03730",
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e",
+      "bytes": 1408
+    }
+  },
+  "technical_source_evidence": {
+    "full_serial_replay": "38876/0 (preceded by 38876/1 first run; unchanged retry)",
+    "official_common_packed": "24514/0 plus profile (54 invocations)"
+  },
+  "actual_native_graphics": "Official Windows EXE launched on RTX 5070 Ti, exit0 after600 frames, stderr empty. Exact canonical native RTX civic 1839/0 at 1280x720, 844x390, 667x375; actual 21 captures/profile; 2084 modeled ticks/profile. Full native graphics gate 2244/0, root viewed representative actual captures. D26 actual candidate-only RTX 940/0 across four profiles, glyph ink gates 4/4 PASS; compared with prior exact headless reference 4/4 PASS, not a new native A/B.",
+  "actual_browser_local": "Actual Chrome WebGL2 ANGLE RTX 5070 Ti at 667x375 and 844x390. Real file chooser .21 title4 preview/cancel/confirm; schema6 export and exact dirty backup, real reload and persisted title/stocks. Original 844 downloader failed due two concurrently created downloads including downloads.htm; corrected isolated filter/replay passed, game code unchanged. D27 actual old fixture magic/bread selection details visible, raw swipe no overlay/selection change; bread deliver +3 coins exactly once. Root inspected screenshots. Physical phones not tested. Actual Web 844 legal civic completion L7 via raw UI, debit bread4/meal4/fruit4/coin8 exact and non-affected state unchanged; input fixture created through legal headless modeled commands; both corrected browser runs exit0.",
+  "actual_browser_hosted": "NOT RUN at build manifest creation; separate post-publication smoke required",
+  "physical_phone": "NOT RUN",
+  "actual_performance": {
+    "hardware": "NVIDIA GeForce RTX 5070 Ti",
+    "initial": {
+      "duration_s": 120.0,
+      "frames": 28776,
+      "mean_fps": 239.8,
+      "p95_ms": 4.232
+    },
+    "developed": {
+      "duration_s": 120.011,
+      "frames": 21943,
+      "mean_fps": 182.84,
+      "p95_ms": 7.612,
+      "max_ms": 25.83
+    },
+    "gate": "PASS 2244/0, graphical=true, strict p95 <=16.7ms"
+  },
+  "publication": "Versioned playable preview; not 1.0; earlier releases unchanged",
+  "files": {
+    "index.js": {
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16",
+      "bytes": 282807,
+      "git_blob_sha": "3386c944d7b0554fb4cafd47c1bebd6942dbc7f8"
+    },
+    "index.apple-touch-icon.png": {
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0",
+      "bytes": 24979,
+      "git_blob_sha": "661a56c3fed917baf3f0e8cf4dce98158dce79ed"
+    },
+    "index.audio.position.worklet.js": {
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9",
+      "bytes": 2968,
+      "git_blob_sha": "e0c6576e38b78c32ef35fe46fde7203b8b8ff8d7"
+    },
+    "index.audio.worklet.js": {
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "bytes": 7298,
+      "git_blob_sha": "3b94cab85cb937fa27056d17648cdbb73e44bdbd"
+    },
+    "index.icon.png": {
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7",
+      "bytes": 7368,
+      "git_blob_sha": "7506afa9cefe871cceb4277f080a9480c482055f"
+    },
+    "index.png": {
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "bytes": 21443,
+      "git_blob_sha": "766b0b66efb1ac8cb53d9cd6b7fa2ef70c6ec559"
+    },
+    "index.pck": {
+      "sha256": "686beb134770e6c494fcbee3b3dea3087d64f2eee8b09665a0c807a361fee9a3",
+      "bytes": 10912484,
+      "git_blob_sha": "bc85e804071bf54293e75af9cb3cd09b3aa3f880"
+    },
+    "index.wasm.part-01.bin": {
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04",
+      "bytes": 16006208,
+      "git_blob_sha": "d69c7ad4bd65a843f6fab5fc92e78d6bca0dcd3c"
+    },
+    "index.wasm.part-02.bin": {
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7",
+      "bytes": 16006207,
+      "git_blob_sha": "77f6ccf4c224a211c8a85b7eb09e7ec002dc7022"
+    },
+    "wasm-parts.js": {
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922",
+      "bytes": 3974,
+      "git_blob_sha": "8005eec47679b9f0d8631d46cc76775a45f461d9"
+    },
+    "FONT-NOTICE.txt": {
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "bytes": 5208,
+      "git_blob_sha": "e9dbd010263dc0310e027d02e898786966995c5b"
+    },
+    "GODOT-COPYRIGHT.txt": {
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a",
+      "bytes": 100339,
+      "git_blob_sha": "01eae4b19e8f0e57ae39b10d664f3e8b30be3d34"
+    },
+    "GODOT-LICENSE.txt": {
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149,
+      "git_blob_sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe"
+    },
+    "ORIGINAL-ASSETS.txt": {
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e",
+      "bytes": 1408,
+      "git_blob_sha": "9bcad428dd8060a7c8e83da6844682510dd03730"
+    },
+    "index.html": {
+      "sha256": "2a043eb76cfbb1c7d13cbd1a3cd0519b3f4ddac383de933f0ed5f1bdf0426d6a",
+      "bytes": 10422,
+      "git_blob_sha": "2818c0c172454b22ae86296d01c680d32860eaf5"
+    },
+    "README.md": {
+      "sha256": "df404b5fa38e22e720b5b96536982efc0eb3ee55ffdc862ba9075d0fa9c808a7",
+      "bytes": 1626,
+      "git_blob_sha": "e00330f136fa8a8b89f3870f7624309806d1d4cf"
+    }
+  },
+  "known_visual_limitations": "Compact task-panel lower level may be clipped; selected civic/expedition lists intentionally scroll, upper labels can be partially clipped but full selected name/cost/status repeat and scrolling remains available. Future D28/D29 private candidates not included."
+}
