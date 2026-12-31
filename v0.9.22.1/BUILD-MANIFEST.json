@@ -1,0 +1,102 @@
+{
+  "candidate": "Lunolesye v0.9.22.1 mobile test preview",
+  "repo": "vovan690055/lunolesye-web",
+  "base_commit": "d940d7f6edd07e446ad3f43641dc494107239f9a",
+  "base_tree": "551a9fbd7cece294bd922f6abf49f35025c6cb2e",
+  "preview_path": "v0.9.22.1/",
+  "profile": "/userfs/Lunolesye-v0.9.22.1",
+  "source_sha256": "8c3cded22684e1403a33e40b78a82d58ef64e3a96b93d7d75e7642ecad5d84df",
+  "canonical_pck_sha256": "242f7686ad1d6a3ad5a8308756ee6b07652e1a002504b70c35a7c3912f9f2b36",
+  "official_web_zip_sha256": "ae0ce494179e4944e22583d115fff1b53daca7324d54257707fccffab9796b8d",
+  "exact_exported_pck_sha256": "30bf07feff53ea6d72c671310f25b2c4f6eb3cec6207eddd14a32833cea5a86e",
+  "exported_pck_bytes": 10920880,
+  "original_wasm_sha256": "ff9a6dd128625680e56144c68144397c3ae8118f7b4af23ade85e5adee4446e0",
+  "original_wasm_bytes": 32012415,
+  "technical_evidence": "Frozen .22.1 full strict first 43782/2 obsolete pause expectations, corrected tests preserve safety, fresh full 43782/0. Official Web exporter exit0; 492 PCK entries MD5 exact, 85 imported scene bytes differ, identical names and scripts/data/audio/licenses vs canonical. Exact official Web PCK actual headless modeled raw first order 3345/0 (15x223, 35 raw actions per profile, 600 modeled timer ticks per profile), reward/save/restart. Native sensor orientation enum6. Separate modal geometry1175/0 + raw developed364/0 + old284/0; rotation39/0 and transfer126/0. Mobile launcher mock 4/4; actual graphical Web/iPhone pending, no claim of release readiness.",
+  "actual_physical_iphone": "NOT RUN (preview for owner acceptance only)",
+  "actual_webgl_runtime": "NOT RUN on new exact export unless separately verified",
+  "launcher": "Official Engine same exact wasm, isolated mobile canvas policy0 and dynamic safe CSS; mock transport tests only",
+  "publication": "additive test preview, not production mobile acceptance",
+  "files": {
+    "index.js": {
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16",
+      "bytes": 282807,
+      "git_blob_sha": "3386c944d7b0554fb4cafd47c1bebd6942dbc7f8"
+    },
+    "index.apple-touch-icon.png": {
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0",
+      "bytes": 24979,
+      "git_blob_sha": "661a56c3fed917baf3f0e8cf4dce98158dce79ed"
+    },
+    "index.audio.position.worklet.js": {
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9",
+      "bytes": 2968,
+      "git_blob_sha": "e0c6576e38b78c32ef35fe46fde7203b8b8ff8d7"
+    },
+    "index.audio.worklet.js": {
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3",
+      "bytes": 7298,
+      "git_blob_sha": "3b94cab85cb937fa27056d17648cdbb73e44bdbd"
+    },
+    "index.icon.png": {
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7",
+      "bytes": 7368,
+      "git_blob_sha": "7506afa9cefe871cceb4277f080a9480c482055f"
+    },
+    "index.png": {
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e",
+      "bytes": 21443,
+      "git_blob_sha": "766b0b66efb1ac8cb53d9cd6b7fa2ef70c6ec559"
+    },
+    "index.pck": {
+      "sha256": "30bf07feff53ea6d72c671310f25b2c4f6eb3cec6207eddd14a32833cea5a86e",
+      "bytes": 10920880,
+      "git_blob_sha": "9017cd59ee35b5be456cea63914a516da4b4ca86"
+    },
+    "index.wasm.part-01.bin": {
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04",
+      "bytes": 16006208,
+      "git_blob_sha": "d69c7ad4bd65a843f6fab5fc92e78d6bca0dcd3c"
+    },
+    "index.wasm.part-02.bin": {
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7",
+      "bytes": 16006207,
+      "git_blob_sha": "77f6ccf4c224a211c8a85b7eb09e7ec002dc7022"
+    },
+    "wasm-parts.js": {
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922",
+      "bytes": 3974,
+      "git_blob_sha": "8005eec47679b9f0d8631d46cc76775a45f461d9"
+    },
+    "FONT-NOTICE.txt": {
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125",
+      "bytes": 5208,
+      "git_blob_sha": "e9dbd010263dc0310e027d02e898786966995c5b"
+    },
+    "GODOT-COPYRIGHT.txt": {
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a",
+      "bytes": 100339,
+      "git_blob_sha": "01eae4b19e8f0e57ae39b10d664f3e8b30be3d34"
+    },
+    "GODOT-LICENSE.txt": {
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80",
+      "bytes": 1149,
+      "git_blob_sha": "0e3ba08d6b2e8cf435241829c96f10b74e4356fe"
+    },
+    "ORIGINAL-ASSETS.txt": {
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e",
+      "bytes": 1408,
+      "git_blob_sha": "9bcad428dd8060a7c8e83da6844682510dd03730"
+    },
+    "index.html": {
+      "sha256": "ca3393c43d8d713e8b67c5b02266f66bfc9d21c03b811bdbb9ad333379a0331a",
+      "bytes": 12471,
+      "git_blob_sha": "a5888f4a161ad444ce1a6a7679030fe16b12c9bc"
+    },
+    "README.md": {
+      "sha256": "a015c42dc8fb437c3c13482d042a3953a88b19f6071f6da51174f934018d898c",
+      "bytes": 1474,
+      "git_blob_sha": "1aa5c08e53777eab409b445e43d58957060b6949"
+    }
+  }
+}
