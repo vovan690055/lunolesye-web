@@ -1,0 +1,86 @@
+{
+  "version": "0.9.22.4",
+  "status": "public-test-preview-not-physically-accepted",
+  "engine": "4.8.stable.official.6b1d9928d",
+  "profile": "/userfs/Lunolesye-v0.9.22.4",
+  "explicit_prior_transfer_schema6": [
+    "0.9.22.3",
+    "0.9.22.2",
+    "0.9.22.1",
+    "0.9.22"
+  ],
+  "stable_promotion": false,
+  "physical_iphone_safari": "NOT RUN",
+  "native_windows_raster_audio": "NOT RUN",
+  "full_technical_checks": 43845,
+  "full_failures": 0,
+  "raw_exact_pack_checks": 9956,
+  "raw_failures": 0,
+  "pck_sha256": "be6fe73e7492928dee7357ea7961d0b599ae1e2734505e8e17a828a92a92dcdc",
+  "files": {
+    "FONT-NOTICE.txt": {
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    "GODOT-COPYRIGHT.txt": {
+      "bytes": 100339,
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a"
+    },
+    "GODOT-LICENSE.txt": {
+      "bytes": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    "ORIGINAL-ASSETS.txt": {
+      "bytes": 1408,
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e"
+    },
+    "README.md": {
+      "bytes": 1945,
+      "sha256": "84bb342678dbc565310fc2b04ba4ce77f044b962af78a79b04c4bb6cd9e7f6a9"
+    },
+    "index.apple-touch-icon.png": {
+      "bytes": 24979,
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0"
+    },
+    "index.audio.position.worklet.js": {
+      "bytes": 2968,
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9"
+    },
+    "index.audio.worklet.js": {
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    "index.html": {
+      "bytes": 12782,
+      "sha256": "a1b8b6f4909f4c7659a0270a79734a1f66549e2673cc8a0f99f1669462c632ea"
+    },
+    "index.icon.png": {
+      "bytes": 7368,
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7"
+    },
+    "index.js": {
+      "bytes": 282807,
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16"
+    },
+    "index.pck": {
+      "bytes": 10938816,
+      "sha256": "be6fe73e7492928dee7357ea7961d0b599ae1e2734505e8e17a828a92a92dcdc"
+    },
+    "index.png": {
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    "index.wasm.part-01.bin": {
+      "bytes": 16006208,
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04"
+    },
+    "index.wasm.part-02.bin": {
+      "bytes": 16006207,
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7"
+    },
+    "wasm-parts.js": {
+      "bytes": 3974,
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922"
+    }
+  }
+}
