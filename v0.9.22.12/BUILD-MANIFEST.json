@@ -1,0 +1,92 @@
+{
+  "version": "0.9.22.12",
+  "status": "test-preview-not-physically-accepted",
+  "engine": "4.8.stable.official.6b1d9928d",
+  "profile": "/userfs/Lunolesye-v0.9.22.12",
+  "change": "actual stock/required quantities for legacy collapsed late goals on landscape when fits, otherwise previous text; no other interface or economy change",
+  "explicit_prior_transfer_schema6": [
+    "0.9.22.11",
+    "0.9.22.10",
+    "0.9.22.9",
+    "0.9.22.8",
+    "0.9.22.7",
+    "0.9.22.6",
+    "0.9.22.5",
+    "0.9.22.4",
+    "0.9.22.3",
+    "0.9.22.2",
+    "0.9.22.1",
+    "0.9.22"
+  ],
+  "two_town_transfer": "export and explicitly import separate files into each selected town slot from 0.9.22.11, 0.9.22.10 or 0.9.22.9; no automatic import, deletion or merge",
+  "stable_promotion": false,
+  "physical_iphone_safari": "NOT RUN",
+  "native_windows_raster_audio": "NOT RUN",
+  "pck_sha256": "8b58c8b116915107af1b228b892b50cd8a474a064549347a1720ab58b7a38b99",
+  "files": {
+    "FONT-NOTICE.txt": {
+      "bytes": 5208,
+      "sha256": "075f91382875da1c4b491f1facf2586f55448705133264d98ce15cab6211b125"
+    },
+    "GODOT-COPYRIGHT.txt": {
+      "bytes": 100339,
+      "sha256": "6acd88cfabbcdca0e435cb90b2f90145e06bdd84231b63a420a9ee3585f1a07a"
+    },
+    "GODOT-LICENSE.txt": {
+      "bytes": 1149,
+      "sha256": "b0435e3b3e4e55238f05f4b306f30524a1b2e20147810d436eaa554fa6855c80"
+    },
+    "ORIGINAL-ASSETS.txt": {
+      "bytes": 1408,
+      "sha256": "b9397e5fab5891210bf3731e342142023594fba34311b5b277d3443b9dc0306e"
+    },
+    "README.md": {
+      "bytes": 4323,
+      "sha256": "b85c2f096978f09039da356f3b24d82a6cc409481aa4000f594ad9c86ccf95ef"
+    },
+    "index.apple-touch-icon.png": {
+      "bytes": 24979,
+      "sha256": "28c5d812b9b5ac06689b612dc2a63941021c92a150c88edf46c1d0d59c8e70a0"
+    },
+    "index.audio.position.worklet.js": {
+      "bytes": 2968,
+      "sha256": "9563a71ccf01e408b2ca37f5a0c9945a49f03c24971c3c7b88bc0c8f047a74a9"
+    },
+    "index.audio.worklet.js": {
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    "index.html": {
+      "bytes": 16211,
+      "sha256": "f019941672910eb9ac3bbf1a4a735448ad4a4b12613029f152b13c6ee5f92c09"
+    },
+    "index.icon.png": {
+      "bytes": 7368,
+      "sha256": "b8405906af8bbdc1e34c49939d6ae86ae3c5f26d2419bf0a16d7c3f76e1daba7"
+    },
+    "index.js": {
+      "bytes": 282807,
+      "sha256": "c430d0e8fbfdbb756b1809ef7b5bb5a3131325ed100bd23c8ff9f353129bbd16"
+    },
+    "index.pck": {
+      "bytes": 10965340,
+      "sha256": "8b58c8b116915107af1b228b892b50cd8a474a064549347a1720ab58b7a38b99"
+    },
+    "index.png": {
+      "bytes": 21443,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    "index.wasm.part-01.bin": {
+      "bytes": 16006208,
+      "sha256": "cecb4d7cf8503d686c96c89e24c54840fd459a6e3620acc674f1601daa060e04"
+    },
+    "index.wasm.part-02.bin": {
+      "bytes": 16006207,
+      "sha256": "2b1bfa9355e09420a5e623a287a68039b0840350475aaa7f5485be3f34408af7"
+    },
+    "wasm-parts.js": {
+      "bytes": 3974,
+      "sha256": "cee0607fc5dd382a263e9e39266d5a9abab2fd9db0f0c6dc0fd864b44454a922"
+    }
+  }
+}
