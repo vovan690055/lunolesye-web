@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Лунолесье — ранняя браузерная версия</title>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+<style>
+:root { color-scheme:dark; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; background:#15251d; color:#f4ead1; }
+* { box-sizing:border-box; }
+html,body { margin:0; width:100%; height:100%; overflow:hidden; }
+#canvas { display:block; width:100vw; height:100dvh; border:0; touch-action:none; outline:none; }
+#canvas.mobile-canvas { position:fixed; left:calc(env(safe-area-inset-left,0px) + var(--mobile-vx,0px)); top:calc(env(safe-area-inset-top,0px) + var(--mobile-vy,0px)); width:calc(var(--mobile-vw,100vw) - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px)); height:calc(var(--mobile-vh,100dvh) - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)); }
+#launcher { position:fixed; inset:0; overflow:auto; background:radial-gradient(ellipse at 75% 15%,#40563c 0%,#1e3228 55%,#111f18 100%); z-index:2; padding:max(18px,env(safe-area-inset-top)) max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left)); display:flex; align-items:center; }
+#launcher[hidden], [hidden] { display:none !important; }
+.panel { width:min(940px,100%); margin:auto; padding:clamp(20px,4vw,36px); border:1px solid #9a9361; border-radius:22px; background:#283b2e; box-shadow:0 12px 45px #0a160d80; }
+.tag { display:inline-block; padding:6px 12px; border:1px solid #b9a875; border-radius:999px; font-size:.8rem; color:#e7d19a; letter-spacing:.03em; }
+h1 { margin:.45rem 0 .3rem; font-size:clamp(2rem,4vw,3.8rem); line-height:1.04; color:#f5dc97; }
+.lead { font-size:clamp(1rem,2vw,1.14rem); color:#e2ebcc; margin:.6rem 0 1.1rem; }
+.columns { display:grid; grid-template-columns:1.1fr 1fr; gap:20px; }
+.card { padding:16px; border-radius:14px; border:1px solid #617857; background:#1b2e23; }
+h2 { font-size:1.12rem; margin:0 0 .65rem; color:#f6dfa4; }
+ol,ul { padding-left:1.25rem; margin:.25rem 0; line-height:1.55; }
+strong { color:#f7d995; }
+small { color:#c5d3b6; line-height:1.4; display:block; }
+#startRow { margin:8px 0 14px; display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
+button { font:inherit; font-weight:750; color:#273924; background:#efd18b; border:2px solid #f8e6ab; min-height:48px; padding:13px 28px; border-radius:12px; cursor:pointer; }
+button:hover { background:#ffe2a0; }
+button:focus-visible { outline:3px solid #fff; outline-offset:3px; }
+button:disabled { filter:grayscale(.4); opacity:.65; cursor:wait; }
+#progress { width:100%; display:block; height:12px; accent-color:#dfc378; }
+#saveInfo { margin-top:14px; }
+#notice:empty { display:none; }
+#notice { color:#f0d7b3; line-height:1.4; margin:.8rem 0 0; white-space:pre-wrap; overflow-wrap:anywhere; }
+#portrait { margin-top:10px; padding:12px; border:1px solid #e1ba78; border-radius:10px; color:#ffe4a3; }
+@media (max-width:680px) { .columns { grid-template-columns:1fr; gap:12px; } .panel { padding:18px; } }
+@media (orientation:landscape) and (max-height:520px) { #launcher { align-items:flex-start; } .panel { padding:15px; margin:0 auto; } h1 { font-size:1.8rem; } .lead { margin:.2rem 0 .6rem; } .card { padding:10px; font-size:.88rem; } #startRow { margin:6px 0 10px; } }
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0" aria-label="Игровое поле Лунолесья">Для игры нужен браузер с WebGL 2.</canvas>
+<noscript>Для запуска игры включите JavaScript.</noscript>
+<main id="launcher" aria-label="Как начать игру">
+ <section class="panel">
+  <span class="tag">ТЕСТОВЫЙ КАНДИДАТ · 0.9.22.15</span>
+  <h1>Лунолесье</h1>
+  <p class="lead">Создайте фэнтезийное поселение, выращивайте урожай, работайте на заказ и открывайте новые земли.</p>
+  <div id="startRow"><button id="start" type="button" disabled aria-busy="true">Подготовка…</button></div>
+  <progress id="progress" hidden aria-label="Загрузка игры"></progress>
+  <p id="notice" role="status" aria-live="polite">Подготавливаем запуск игры.</p>
+  <div class="columns" id="instructions">
+   <section class="card"><h2>Первые шаги</h2><ol>
+    <li>Короткая строка задания подсказывает следующий шаг. «Строить» у подходящей цели открывает обычный предпросмотр: выберите клетку и отдельно подтвердите. «К цели» показывает нужное место, не расходуя ресурсы; нажмите действие отдельно. «Каталог» открывает выбор построек. Пока открыт журнал, время на паузе; вернитесь в город, чтобы производство продолжилось.</li>
+    <li>Постройте <strong>Поле</strong>: «Строить» по цели → свободная клетка → «Подтвердить».</li>
+    <li>Тап по полю выбирает его; затем нажмите «Посеять» или «Собрать». Для нескольких полей используйте режим «Урожай» и проведите по ним.</li>
+    <li>Постройте <strong>Мельницу</strong>: пшеница → мука.</li>
+    <li>Постройте <strong>Пекарню</strong>: мука → хлеб.</li>
+    <li>Первый заказ ратуши: 4 хлеба (2 за партию). Повторите цепочку дважды. Получайте монеты и открывайте уровни.</li>
+   </ol></section>
+   <section class="card"><h2>Управление</h2><ul>
+    <li><strong>ПК:</strong> клик — выбрать, перетаскивание — двигать карту, колёсико — масштаб. WASD — камера, Esc — отменить.</li>
+    <li><strong>Телефон:</strong> касание — выбрать, один палец — сдвиг карты, два — масштаб. Выбирайте удобную ориентацию; интерфейс адаптируется.</li>
+    <li>Дерево и камень можно добывать с обозначенных участков или через склад.</li>
+    <li>«Журнал» подскажет, что делать дальше. «Сохранить» записывает город в этот браузер. В стартовом окне или Меню выберите «Города»: создайте второй город только после подтверждения, первый сохранится отдельно. Перенос относится к выбранному городу. Для двух городов скачайте две отдельные копии.</li>
+   </ul></section>
+  </div>
+  <p id="portrait" hidden>Интерфейс адаптируется к экрану.</p>
+  <small id="saveInfo">Отдельная версия: прежние сохранения не меняются и не переносятся автоматически. В .22.14, .22.13, .22.12, .22.11, .22.10, .22.9, .22.8, .22.7, .22.6, .22.5, .22.4, .22.3, .22.2, .22.1, .22, .21, .20, .19 или .18 откройте Меню → Перенос города, скачайте файл; здесь выберите его, сравните города и подтвердите замену. Поддерживаются формат 6 из .22.14/.22.13/.22.12/.22.11/.22.10/.22.9/.22.8/.22.7/.22.6/.22.5/.22.4/.22.3/.22.2/.22.1/.22, формат 5 из .21/.20/.19 и формат 4 из .18; версия .22.15 имеет отдельный профиль. В этой тестовой версии доработаны свайп, щипок и выбор объекта. У подходящих целей кнопка «Строить» открывает обычный предпросмотр: выберите клетку и подтвердите отдельно. На тесном экране доступен каталог. Тап по полю выбирает его; посев и сбор — отдельными кнопками. В карточках производства можно перейти к существующему источнику недостающего сырья; после двух заказов доступны работники. Если для раннего заказа текущей партии хлеба недостаточно, подсказка может предложить собрать уже готовое ручное сырьё; при достаточном выпуске или нескольких готовых партиях прежний маршрут сохраняется. Обновлены фазы полей, трава, деревья, ратуша, освещение, детали сцен и интерфейса. Улучшены естественный грунт, лесной рельеф за пределами игровой сетки и подписи сохранений. Новые внешние деревья декоративные. «Общий вид» в графических настройках подбирает обзор зданий; обычный масштаб и положение по умолчанию не меняются. Экономика, длительности рецептов, формат сохранения и правила времени не изменены. Это проверочная версия, не финальный продукт. Перенос двух городов из 0.9.22.14, 0.9.22.13, 0.9.22.12, 0.9.22.11, 0.9.22.10 или 0.9.22.9 (каждый отдельно): в старой версии «Меню → Города» выберите город 1, затем «Меню → Перенос города» и скачайте копию (город-1.json). Повторите для города 2, если он создан (город-2.json). В 0.9.22.15 выберите/создайте городской слот 1, откройте «Меню → Перенос города», выберите файл города 1, проверьте сравнение и явно подтвердите замену города 1. Повторите отдельно для города 2. Старые профили и исходные файлы храните до проверки. Предыдущая копия и архив относятся только к выбранному городу. Автоматического переноса, удаления или объединения городов нет. Храните исходную копию. На 6 уровне доступны «Поручения жителей»; городские проекты, план запасов и экспедиции расширяют развитие города. В выбранной Гильдии мастеров кнопка укажет на существующую столярную или каменщика при нехватке досок или блоков; ресурсы при переходе не расходуются. Физический iPhone Safari и native Windows именно этой версии ещё не приняты. Самостоятельная браузерная проверка не заменяет физическую приёмку устройств.</small>
+ </section>
+</main>
+<script src="index.js"></script>
+<script src="wasm-parts.js"></script>
+<script>
+'use strict';
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":11222868,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_THREADS_ENABLED = false;
+let engine;
+const launcher=document.getElementById('launcher'), start=document.getElementById('start'), progress=document.getElementById('progress'), notice=document.getElementById('notice'), portrait=document.getElementById('portrait'), canvas=document.getElementById('canvas');
+let started=false;
+// Mobile: keep canvas backing size and its CSS safe rectangle in sync. The
+// official Godot policy 2 overwrites canvas CSS from the whole window, so
+// only here use policy 0 (template-controlled resizing) for coarse pointers.
+portrait.hidden=true;
+if(window.matchMedia && window.matchMedia('(pointer:coarse)').matches){
+ GODOT_CONFIG.canvasResizePolicy=0;
+ canvas.classList.add('mobile-canvas');
+ const updateCanvas=()=>{
+  const vv=window.visualViewport;
+  const w=vv?.width||window.innerWidth, h=vv?.height||window.innerHeight;
+  if(!(Number.isFinite(w)&&Number.isFinite(h)&&w>0&&h>0))return;
+  canvas.style.setProperty('--mobile-vw',`${w}px`);
+  canvas.style.setProperty('--mobile-vh',`${h}px`);
+  canvas.style.setProperty('--mobile-vx',`${vv?.offsetLeft||0}px`);
+  canvas.style.setProperty('--mobile-vy',`${vv?.offsetTop||0}px`);
+  const rect=canvas.getBoundingClientRect();
+  if(!(rect.width>0&&rect.height>0))return;
+  const dpr=Number.isFinite(window.devicePixelRatio)&&window.devicePixelRatio>0?window.devicePixelRatio:1;
+  const pxw=Math.max(1,Math.floor(rect.width*dpr)), pxh=Math.max(1,Math.floor(rect.height*dpr));
+  if(canvas.width!==pxw)canvas.width=pxw;
+  if(canvas.height!==pxh)canvas.height=pxh;
+ };
+ let resizePending=false;
+ const schedule=()=>{if(resizePending)return;resizePending=true;window.requestAnimationFrame(()=>{resizePending=false;updateCanvas();});};
+ updateCanvas(); window.addEventListener('resize',schedule);
+ window.visualViewport?.addEventListener('resize',schedule);
+ window.visualViewport?.addEventListener('scroll',schedule);
+ if(typeof window.ResizeObserver==='function')new window.ResizeObserver(schedule).observe(canvas);
+}
+function failure(error) {
+ console.error(error);
+ notice.textContent='Не удалось запустить игру. Проверьте поддержку WebGL 2 и попробуйте обновить браузер.\n'+String(error?.message ?? error ?? 'Неизвестная ошибка');
+ progress.hidden=true; start.setAttribute('aria-busy','false'); start.textContent='Перезагрузить';
+ start.onclick=()=>location.reload(); start.disabled=false; launcher.hidden=false;
+}
+async function begin(){
+ if(started)return;
+ started=true; start.disabled=true; start.setAttribute('aria-busy','true'); start.textContent='Загрузка…'; progress.hidden=false;
+ notice.textContent='Загружается трёхмерная игра — это может занять некоторое время.';
+ try {
+  const missing=Engine.getMissingFeatures({threads:GODOT_THREADS_ENABLED});
+  if(missing.length)throw Error(missing.join('\n'));
+  // Load and verify the split WASM via official Engine.load; the adapter
+  // restores fetch before normal PCK/audio/game initialization.
+  await LunolesyeWasm.load(Engine, GODOT_CONFIG.executable, document.baseURI, (loaded,total)=>{
+    progress.max=total;progress.value=loaded;
+    notice.textContent=`Подготовка движка: ${Math.round(loaded*100/total)}%`;
+  });
+  notice.textContent='Движок проверен. Запуск игры…';
+  await engine.startGame({
+    canvas:canvas,
+    onProgress:(current,total)=>{
+     if(current>0 && total>0){progress.max=total;progress.value=current;notice.textContent=`Загрузка игры: ${Math.min(100,Math.round(current*100/total))}%`;}
+     else {progress.removeAttribute('value');progress.removeAttribute('max');}
+    },
+    onExit:()=>{launcher.hidden=false;progress.hidden=true;notice.textContent='Игра закрыта. Вы можете запустить её снова.';start.setAttribute('aria-busy','false');start.textContent='Вернуться в игру';start.onclick=()=>location.reload();start.disabled=false;}
+  });
+  start.setAttribute("aria-busy","false");launcher.hidden=true;canvas.focus();
+ } catch(err){failure(err);}
+}
+try {
+ if(typeof Engine!=="function" || typeof LunolesyeWasm==="undefined" || typeof LunolesyeWasm.load!=="function")throw Error("Не загрузились файлы запуска.");
+ engine=new Engine(GODOT_CONFIG);
+ start.onclick=begin; start.textContent="Начать игру"; notice.textContent=""; start.setAttribute("aria-busy","false"); start.disabled=false;
+} catch(err){failure(err);}
+</script>
+</body>
+</html>
+
